@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Premium Responsive Demo | Cognifyz Task</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+    />
+
+    <style>
+      body {
+        background: #f5f7fa;
+        font-family: "Inter", sans-serif;
+      }
+      .p-card {
+        border-radius: 16px;
+        overflow: hidden;
+        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+        transition: 0.3s ease;
+      }
+      .p-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 14px 36px rgba(0, 0, 0, 0.12);
+      }
+      .premium-img {
+        height: 220px;
+        object-fit: cover;
+        width: 100%;
+      }
+      footer {
+        margin-top: 50px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Navbar section -->
+    <nav class="navbar is-light p-3 mb-4 shadow-sm rounded">
+      <div
+        class="navbar-brand is-flex is-justify-content-center is-align-items-center"
+        style="width: 100%"
+      >
+        <p class="navbar-item has-text-weight-semibold is-size-5"></p>
+        COGNIFYZ INTERNSHIP TASK
+      </div>
+    </nav>
+
+    <!-- Header Section -->
+    <header class="has-text-centered mb-6">
+      <h1 class="title is-3">Explore Our Stunning Cards & Layout</h1>
+      <p class="subtitle is-6">
+        Built using <strong>Bulma</strong> &
+        <strong>Bootstrap</strong> frameworks
+      </p>
+    </header>
+
+    <!-- Bulma  Card Section -->
+    <section class="section">
+      <h2 class="title is-4 has-text-centered mb-5">Bulma Card Component</h2>
+
+      <div class="container" style="max-width: 600px">
+        <article class="card p-card">
+          <img
+            src="./images/image1.jpg"
+            alt="Historic Architecture in France"
+            loading="lazy"
+            class="premium-img"
+          />
+
+          <div class="card-content">
+            <p class="title is-4">Historic Architecture</p>
+            <p class="subtitle is-6">By Benu Sen · Jan 2025</p>
+            <p class="description truncate">
+              This card is built using the Bulma framework. It is fully
+              responsive, beautifully styled, and includes hover animation, alt
+              text, and semantic structure.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Bootstrap Grid Section -->
+    <section class="Grid">
+      <div class="container">
+        <h2 class="h4 text-center mb-5">
+          <strong>Bootstrap Grid Layout</strong>
+        </h2>
+
+        <div class="row g-4">
+          <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+            <div class="card p-card">
+              <img
+                src="./images/image2.jpg"
+                class="card-img-top premium-img"
+                alt="Beach"
+                loading="lazy"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Beach</h5>
+                <p class="card-text">
+                  A beautiful beach landscape features soft golden sand and a
+                  peaceful horizon. It perfectly captures the refreshing feeling
+                  of the seaside.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+            <div class="card p-card">
+              <img
+                src="./images/image3.jpg"
+                class="card-img-top premium-img"
+                alt="Mountains"
+                loading="lazy"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Mountains</h5>
+                <p class="card-text">
+                  A majestic mountain landscape includes towering peaks and a
+                  refreshing natural environment that showcases the beauty of
+                  the outdoors.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+            <div class="card p-card">
+              <img
+                src="./images/image4.jpg"
+                class="card-img-top premium-img"
+                alt="Ocean waves"
+                loading="lazy"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Cheese Cake</h5>
+                <p class="card-text">
+                  A cheesecake is layered with sweet lychee pieces and topped
+                  with a glossy blueberry layer. It creates a perfect blend of
+                  flavors and colors.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+            <div class="card p-card">
+              <img
+                src="./images/image5.jpg"
+                class="card-img-top premium-img"
+                alt="Desert dunes"
+                loading="lazy"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Desert</h5>
+                <p class="card-text">
+                  A stunning view shows endless desert dunes shaped by the wind.
+                  They glow under bright sunlight, creating a dramatic and
+                  peaceful atmosphere.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="has-text-centered p-4">
+      <p class="is-size-7">
+        © 2025 Mrunal Divate | Cognifyz Web Development Internship Task
+      </p>
+    </footer>
+
+    <script>
+      const desc = document.querySelector(".description");
+      const full = desc.textContent;
+      const half = full.substring(0, Math.floor(full.length / 2)) + "... ";
+      desc.textContent = half;
+
+      const btn = document.createElement("a");
+      btn.textContent = "Read More";
+      btn.href = "#";
+      btn.style.marginLeft = "4px";
+      btn.onclick = (e) => {
+        e.preventDefault();
+        if (btn.textContent === "Read More") {
+          desc.textContent = full;
+          btn.textContent = "Show Less";
+        } else {
+          desc.textContent = half;
+          btn.textContent = "Read More";
+        }
+      };
+      desc.after(btn);
+    </script>
+  </body>
+</html>
